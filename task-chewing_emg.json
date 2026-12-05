@@ -1,0 +1,25 @@
+{
+  "TaskName": "chewing",
+  "TaskDescription": "Within-session crossover (two blocks: anaesthesia and placebo, counterbalanced). Each block: four 60-second rhythmic gum-chewing bouts separated by ~4 min cognitive tasks (auditory oddball and verbal 2-back). Topical lidocaine 10% or matched placebo applied at block onset.",
+  "Instructions": "Chew at your comfortable rhythm for 60 seconds when the onset tone sounds.",
+  "SamplingFrequency": 1024,
+  "PowerLineFrequency": 50,
+  "RecordingType": "continuous",
+  "EMGPlacementScheme": "ChannelSpecific",
+  "EMGReference": "ChannelSpecific",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BioSemi_ActiveTwo_frontend": {
+      "Description": "DC-coupled, anti-alias filter at Nyquist (512 Hz)"
+    }
+  },
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "EMGChannelCount": 4,
+  "TriggerChannelCount": 1,
+  "ElectrodeMaterial": "Ag/AgCl",
+  "ElectrodeType": "cup",
+  "SkinPreparation": "Skin cleaned with abrasive paste; electrode gel applied over masseter belly.",
+  "InstitutionName": "Universidad de Valparaiso",
+  "InstitutionAddress": "Valparaiso, Chile"
+}

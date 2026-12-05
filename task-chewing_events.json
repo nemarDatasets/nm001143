@@ -1,0 +1,31 @@
+{
+  "onset": {
+    "Description": "Event onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration; 60 s for chewing bout onset, 0 for offset/markers",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Event category",
+    "Levels": {
+      "chewing_bout": "Onset of a 60-second chewing bout (event_code=1)",
+      "chewing_bout_end": "Offset of a chewing bout (event_code=2)",
+      "rest_marker": "Onset of rest/cognitive-task period (event_code=3–6)"
+    }
+  },
+  "event_code": {
+    "Description": "Raw numeric trigger code from the Status channel"
+  },
+  "bout_index": {
+    "Description": "Sequential bout number within the recording (1–8). For arm R1: bouts 1-4 = anaesthesia, 5-8 = placebo. For arm R2: bouts 1-4 = placebo, 5-8 = anaesthesia. n/a for non-bout events."
+  },
+  "condition": {
+    "Description": "Experimental condition for this bout. n/a for non-bout events.",
+    "Levels": {
+      "ANE": "Anaesthesia (lidocaine 10%)",
+      "PLA": "Placebo (saline)"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier (sub-<label>)"
+  },
+  "arm": {
+    "Description": "Counterbalancing arm",
+    "Levels": {
+      "R1": "Anaesthesia block first (bouts 1-4 = ANE, 5-8 = PLA)",
+      "R2": "Placebo block first (bouts 1-4 = PLA, 5-8 = ANE)"
+    }
+  },
+  "first_condition": {
+    "Description": "Condition administered in the first block",
+    "Levels": {
+      "ANE": "Anaesthesia (lidocaine 10%)",
+      "PLA": "Placebo (saline)"
+    }
+  },
+  "qc_included": {
+    "Description": "Included in main analyses after automated EMG QC",
+    "Levels": {
+      "yes": "Included (N=34)",
+      "no": "Excluded: dead electrode in one condition"
+    }
+  }
+}

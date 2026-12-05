@@ -1,0 +1,71 @@
+# Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation
+
+## What this dataset is
+
+BIDS (raw) neurophysiology dataset: Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation. This deposit contains 36 participant(s); task(s): chewing. Source record: https://zenodo.org/records/20601653.
+Dataset: Masseter EMG under topical dental anaesthesia — within-session crossover
+==================================================================================
+
+BIDS version: 1.9.0
+Modality: EMG (surface electromyography)
+N subjects: 36 (identifiers M1-M7, PS1-PS15, S1-S14)
+Final analysis sample: N=34 (M3 and M7 excluded by automated QC; see participants.tsv)
+
+Contents
+--------
+One BDF file per participant with four raw masseter EMG channels (EXG5–EXG8) at
+1024 Hz, plus a Status trigger channel. No filters applied to the exported data.
+
+Channels
+--------
+  EXG5  Left masseter, positive pole   (monopolar, V, CMS/DRL reference)
+  EXG6  Left masseter, negative pole
+  EXG7  Right masseter, positive pole
+  EXG8  Right masseter, negative pole
+  Status  BioSemi trigger channel
+
+Bipolar derivation (Left = EXG5-EXG6, Right = EXG7-EXG8) is computed in the
+analysis scripts, not in these files.
+
+Experimental design
+-------------------
+Within-session crossover: two chewing blocks (anaesthesia and placebo) in
+counterbalanced order, separated by ~4 minutes. Each block: four 60-second
+chewing bouts (B1-B4) with cognitive tasks (auditory oddball + verbal 2-back)
+performed between bouts. See task-chewing_events.json for event code details.
+
+Arm assignment (participants.tsv):
+  R1 (n=18): anaesthesia block first (bouts 1-4 = ANE, 5-8 = PLA)
+  R2 (n=18): placebo block first     (bouts 1-4 = PLA, 5-8 = ANE)
+
+Recording system
+----------------
+BioSemi ActiveTwo, 1024 Hz, Ag/AgCl cup electrodes over masseter belly.
+Original recording: 64-channel EEG + 8 external electrodes (EXG1-8).
+Only masseter channels (EXG5-8) are included in this dataset.
+
+Analysis code & paper
+---------------------
+https://github.com/sespinoza-cl/Pap2026-3-emg-ane
+
+License
+-------
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+Please cite the associated paper when using these data.
+
+## Citation and contact
+
+Espinoza, Sebastian. "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation". https://zenodo.org/records/20601653. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Packaged as BIDS-compliant files (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: none. No ethics statement was found in the source record or its publication.
+
+## At a glance
+
+- 36 participant(s); task(s): chewing (conversion is signal-identical; details in Conversion above).
