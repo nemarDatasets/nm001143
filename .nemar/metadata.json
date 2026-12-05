@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Espinoza, Sebastian": {
+      "orcid": "0000-0001-9678-2665",
+      "affiliations": [
+        {
+          "name": "Universidad Andrés Bello",
+          "identifier": "https://ror.org/01qq57711",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20601653",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.20601652",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001143",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001143",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "2.23 GB (37 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Surface electromyography recordings from the masseter muscles of 36 participants performing chewing bouts under topical dental anaesthesia and placebo in a within-session counterbalanced crossover design. Each block comprised four 60-second chewing bouts interleaved with cognitive tasks (auditory oddball and verbal 2-back). The dataset supports analysis of sensorimotor gain compensation and the preservation of masticatory rhythm during transient somatosensory deprivation.",
+  "methods_description": "Recorded with a BioSemi ActiveTwo system at 1024 Hz using Ag/AgCl cup electrodes over the masseter belly. Four raw masseter EMG channels (EXG5-EXG8) and a Status trigger channel were exported without filtering. Two chewing blocks (anaesthesia and placebo) were separated by about 4 minutes, in counterbalanced order, and each block had four 60-second chewing bouts.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Mastication",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008409"
+    },
+    {
+      "term": "Masseter Muscle",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008406"
+    },
+    {
+      "term": "topical anaesthesia"
+    },
+    {
+      "term": "sensorimotor compensation"
+    },
+    {
+      "term": "crossover design"
+    }
+  ],
+  "source_hash": "38f11100165563209df9270dc9827f255e4ca7871d50cc0c171d52cd2d2251af"
+}
