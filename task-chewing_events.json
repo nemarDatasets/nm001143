@@ -1,11 +1,13 @@
 {
   "onset": {
     "Description": "Event onset relative to recording start",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "Event duration; 60 s for chewing bout onset, 0 for offset/markers",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
     "Description": "Event category",
@@ -13,7 +15,8 @@
       "chewing_bout": "Onset of a 60-second chewing bout (event_code=1)",
       "chewing_bout_end": "Offset of a chewing bout (event_code=2)",
       "rest_marker": "Onset of rest/cognitive-task period (event_code=3–6)"
-    }
+    },
+    "LongName": "Event category"
   },
   "event_code": {
     "Description": "Raw numeric trigger code from the Status channel"

@@ -12,7 +12,7 @@
     "https://doi.org/10.5281/zenodo.20601652"
   ],
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/20601653",
