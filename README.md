@@ -1,10 +1,14 @@
 # Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation
 
-## What this dataset is
+BIDS EMG dataset: surface masseter EMG from 36 participants chewing gum under topical dental anaesthesia or placebo (within-session crossover). One BDF recording per participant, 43.2 hours in total (measured from the file headers), 1024 Hz.
 
-BIDS (raw) neurophysiology dataset: Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation. This deposit contains 36 participant(s); task(s): chewing. Source record: https://zenodo.org/records/20601653.
-Dataset: Masseter EMG under topical dental anaesthesia — within-session crossover
-==================================================================================
+## Source
+Espinoza, Sebastian. "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation". Zenodo record 20601653, https://zenodo.org/records/20601653, DOI 10.5281/zenodo.20601653, licence CC-BY-4.0. Analysis code: https://github.com/sespinoza-cl/Pap2026-3-emg-ane. The associated paper had no DOI at the time of this deposit.
+
+## Upstream description
+The text below is the README of the Zenodo record.
+
+Masseter EMG under topical dental anaesthesia — within-session crossover.
 
 BIDS version: 1.9.0
 Modality: EMG (surface electromyography)
@@ -51,21 +55,13 @@ https://github.com/sespinoza-cl/Pap2026-3-emg-ane
 License
 -------
 Creative Commons Attribution 4.0 International (CC BY 4.0).
-Please cite the associated paper when using these data.
+Please cite the associated paper when using these data (in submission at the time of the upstream release).
 
-## Citation and contact
+## Events
+`sub-*/emg/*_events.tsv` hold the upstream event files: chewing bout onsets and offsets with the condition of each bout, and `rest_marker` rows for trigger codes 3-6. Column and code descriptions are in `task-chewing_events.json`.
 
-Espinoza, Sebastian. "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation". https://zenodo.org/records/20601653. This deposit is a signal-identical BIDS conversion of that release.
+## Ethics
+The dataset author's analysis repository (https://github.com/sespinoza-cl/Pap2026-3-emg-ane, README, section "Ethics") states: "Data collected under ethics approval from the Ethics Committee, School of Dentistry, Universidad de Valparaíso (registration code POSTG-06-22), in accordance with the Declaration of Helsinki. All participants provided written informed consent. This secondary analysis falls within the scope of the original approval."
 
-## Conversion
-
-Packaged as BIDS-compliant files (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: none. No ethics statement was found in the source record or its publication.
-
-## At a glance
-
-- 36 participant(s); task(s): chewing (conversion is signal-identical; details in Conversion above).
+## Licence
+CC-BY-4.0 (see `LICENSE`).

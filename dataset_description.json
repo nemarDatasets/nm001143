@@ -8,15 +8,18 @@
   "HowToAcknowledge": "Cite the associated paper (DOI pending) and the dataset DOI.",
   "ReferencesAndLinks": [
     "https://github.com/sespinoza-cl/Pap2026-3-emg-ane",
-    "https://zenodo.org/records/20601653",
-    "https://doi.org/10.5281/zenodo.20601652"
+    "https://zenodo.org/records/20601653"
   ],
   "DatasetType": "raw",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/20601653",
-      "DOI": "10.5281/zenodo.20601653"
+      "DOI": "10.5281/zenodo.20601653",
+      "Version": "20601653"
     }
+  ],
+  "EthicsApprovals": [
+    "Data collected under ethics approval from the Ethics Committee, School of Dentistry, Universidad de Valparaíso (registration code POSTG-06-22), in accordance with the Declaration of Helsinki."
   ]
 }
