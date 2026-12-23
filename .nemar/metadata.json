@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
-  "description": "Surface electromyography recordings from the masseter muscles of 36 participants chewing gum under topical dental anaesthesia or placebo in a within-session crossover design. The dataset tests whether sensorimotor gain compensation preserves masticatory rhythm during transient somatosensory deprivation. Each participant has one BDF recording at 1024 Hz, totalling about 43.2 hours, with chewing bouts interleaved with cognitive tasks.",
-  "methods_description": "BioSemi ActiveTwo system at 1024 Hz with Ag/AgCl cup electrodes over the masseter belly; four raw masseter EMG channels (EXG5-EXG8) plus a status trigger channel were exported without filtering. Two counterbalanced chewing blocks (anaesthesia and placebo), separated by about 4 minutes, each comprised four 60-second chewing bouts with auditory oddball and verbal 2-back tasks performed between bouts.",
+  "description": "Surface electromyography recordings from the masseter muscles of 36 participants chewing gum under topical dental anaesthesia and under placebo, using a within-session counterbalanced crossover design. Each participant has one BDF recording at 1024 Hz with four EMG channels and a trigger channel, covering eight 60-second chewing bouts interleaved with cognitive tasks. The dataset supports study of how sensorimotor gain compensation preserves masticatory rhythm during transient somatosensory deprivation.",
+  "methods_description": "Recorded with a BioSemi ActiveTwo system at 1024 Hz using Ag/AgCl cup electrodes over the masseter belly. Two chewing blocks (anaesthesia and placebo) were counterbalanced and separated by about 4 minutes. Each block had four 60-second chewing bouts, with auditory oddball and verbal 2-back tasks performed between bouts. Raw masseter channels (EXG5-8) and a trigger channel were exported without filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,15 +38,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008406"
     },
     {
-      "term": "Anesthesia, Dental",
+      "term": "Anesthesia, Local",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000766"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000772"
     },
     {
-      "term": "somatosensory deprivation"
+      "term": "sensorimotor compensation"
     },
     {
-      "term": "sensorimotor control"
+      "term": "crossover design"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e743197f4027bafcc7df94db2ae63ea9885109ee5b94a874599c188dabd909af"
+  "source_hash": "6f28d5cb5722b172ec077e98d2446ed705f13552ae8a8b8a885cef1bae12f607"
 }
