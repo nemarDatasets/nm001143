@@ -1,6 +1,6 @@
 # Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation
 
-BIDS EMG dataset: surface masseter EMG from 36 participants chewing gum under topical dental anaesthesia or placebo (within-session crossover). One BDF recording per participant, 43.2 hours in total (measured from the file headers), 1024 Hz.
+BIDS EMG dataset: surface masseter EMG from 36 participants chewing gum under topical dental anaesthesia or placebo (within-session crossover). One BDF recording per participant, 43.2 hours in total (measured from the file headers), 1024 Hz, 5 channels per recording (4 EMG and 1 trigger).
 
 ## Source
 Espinoza, Sebastian. "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation". Zenodo record 20601653, https://zenodo.org/records/20601653, DOI 10.5281/zenodo.20601653, licence CC-BY-4.0. Analysis code: https://github.com/sespinoza-cl/Pap2026-3-emg-ane. The associated paper had no DOI at the time of this deposit.
