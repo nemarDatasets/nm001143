@@ -1,3 +1,6 @@
+1.0.4	2026-12-25
+  - README: described the anonymised BDF header fields and the low-pass values stated in the BDF headers.
+
 1.0.3	2026-12-23
   - Added the ethics approval statement published by the dataset author to EthicsApprovals and the README.
   - Rewrote README with Source, Events, Ethics and Licence sections; added LICENSE file.

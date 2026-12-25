@@ -5,6 +5,11 @@ BIDS EMG dataset: surface masseter EMG from 36 participants chewing gum under to
 ## Source
 Espinoza, Sebastian. "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation". Zenodo record 20601653, https://zenodo.org/records/20601653, DOI 10.5281/zenodo.20601653, licence CC-BY-4.0. Analysis code: https://github.com/sespinoza-cl/Pap2026-3-emg-ane. The associated paper had no DOI at the time of this deposit.
 
+## Conversion notes
+All 36 BDF files of the Zenodo record are included, with the upstream participant identifiers. The signal data are byte-identical to the Zenodo files. In 34 files the patient, recording and start date/time header fields were replaced with anonymous placeholders (`X`, 01.01.85); the files of sub-M2 and sub-PS1 are unchanged.
+
+The BDF header prefiltering field states a low-pass of 208 Hz in 34 files and 512 Hz in the files of sub-M2 and sub-PS1. `task-chewing_channels.tsv` and `task-chewing_emg.json` keep the 512 Hz value given upstream.
+
 ## Upstream description
 The text below is the README of the Zenodo record.
 
