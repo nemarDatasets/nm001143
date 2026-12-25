@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
-  "description": "Surface electromyography recordings from the masseter muscles of 36 participants chewing gum under topical dental anaesthesia and under placebo, using a within-session counterbalanced crossover design. Each participant has one BDF recording at 1024 Hz with four EMG channels and a trigger channel, covering eight 60-second chewing bouts interleaved with cognitive tasks. The dataset supports study of how sensorimotor gain compensation preserves masticatory rhythm during transient somatosensory deprivation.",
-  "methods_description": "Recorded with a BioSemi ActiveTwo system at 1024 Hz using Ag/AgCl cup electrodes over the masseter belly. Two chewing blocks (anaesthesia and placebo) were counterbalanced and separated by about 4 minutes. Each block had four 60-second chewing bouts, with auditory oddball and verbal 2-back tasks performed between bouts. Raw masseter channels (EXG5-8) and a trigger channel were exported without filtering.",
+  "description": "Surface electromyography (EMG) recordings from the masseter muscles of 36 participants chewing gum under topical dental anaesthesia and under placebo, in a within-session counterbalanced crossover design. Recordings were made with a BioSemi ActiveTwo system at 1024 Hz and comprise four EMG channels and one trigger channel per participant. The data are intended for studying how masticatory rhythm is preserved through sensorimotor gain compensation during transient somatosensory deprivation.",
+  "methods_description": "Each participant completed two chewing blocks (anaesthesia and placebo) in counterbalanced order, separated by about 4 minutes. Each block had four 60-second chewing bouts with cognitive tasks (auditory oddball and verbal 2-back) between bouts. Masseter EMG was recorded with Ag/AgCl cup electrodes over the muscle belly using a BioSemi ActiveTwo system at 1024 Hz, with bipolar derivations computed during analysis.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,19 +28,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "Mastication",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008409"
-    },
-    {
       "term": "Masseter Muscle",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008406"
     },
     {
-      "term": "Anesthesia, Local",
+      "term": "Mastication",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000772"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008409"
+    },
+    {
+      "term": "Anesthesia, Dental",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000766"
     },
     {
       "term": "sensorimotor compensation"
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6f28d5cb5722b172ec077e98d2446ed705f13552ae8a8b8a885cef1bae12f607"
+  "source_hash": "e183c025577a88453b05eff31008c5573a027283cda795d59409c6998d6c1498"
 }
