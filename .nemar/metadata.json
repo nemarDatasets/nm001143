@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
-  "description": "Raw surface masseter electromyography (EMG) recorded from 36 participants during rhythmic gum chewing under topical dental anaesthesia and placebo in a counterbalanced crossover design. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and a trigger channel, totalling about 43.2 hours. The dataset supports investigation of sensorimotor gain compensation and masticatory rhythm during transient somatosensory deprivation.",
-  "methods_description": "Ag/AgCl cup electrodes recorded left and right masseter poles with a BioSemi ActiveTwo system (CMS/DRL reference) at 1024 Hz. Each participant completed two blocks (anaesthesia and placebo, counterbalanced) with four 60-second gum chewing bouts per block, interleaved with cognitive tasks (auditory oddball and verbal 2-back).",
+  "description": "Raw surface masseter electromyography (EMG) recorded from 36 participants during rhythmic gum chewing in a counterbalanced crossover of topical dental anaesthesia and placebo. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and a trigger channel, totalling about 43.2 hours. The dataset supports investigation of how sensorimotor gain compensation preserves masticatory rhythm during transient somatosensory deprivation.",
+  "methods_description": "Ag/AgCl cup electrodes recorded the left and right masseter poles with the BioSemi CMS/DRL reference system at 1024 Hz. Each participant completed two blocks (anaesthesia and placebo) in a counterbalanced crossover, with four 60-second gum-chewing bouts per block. Auditory oddball and verbal 2-back cognitive tasks were performed between bouts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008406"
     },
     {
-      "term": "topical anaesthesia"
+      "term": "dental anaesthesia"
     },
     {
       "term": "somatosensory deprivation"
@@ -80,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "41cf4c347126f31e62478b15ad24d42e48bbbfc8badb205afac2ca45ec393e22"
+  "source_hash": "7637e239fd541b2a1aa58c96837a83578d9a88ba996889cb6c60d9dd91662df8"
 }
