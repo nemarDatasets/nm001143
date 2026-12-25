@@ -5,13 +5,13 @@
   "Authors": [
     "Espinoza, Sebastian"
   ],
-  "HowToAcknowledge": "Cite the associated paper (DOI pending) and the dataset DOI.",
+  "HowToAcknowledge": "Cite the Zenodo dataset (10.5281/zenodo.20601653) and the associated paper as requested by the author.",
   "ReferencesAndLinks": [
     "https://github.com/sespinoza-cl/Pap2026-3-emg-ane",
     "https://zenodo.org/records/20601653"
   ],
   "DatasetType": "raw",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/20601653",

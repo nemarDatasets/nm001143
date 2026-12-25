@@ -10,7 +10,7 @@
   "SoftwareFilters": "n/a",
   "HardwareFilters": {
     "BioSemi_ActiveTwo_frontend": {
-      "Description": "DC-coupled, anti-alias filter at Nyquist (512 Hz)"
+      "Description": "DC-coupled. BDF headers report low-pass settings of 208 Hz or 512 Hz. See the applicable channels.tsv for each recording."
     }
   },
   "Manufacturer": "BioSemi",
