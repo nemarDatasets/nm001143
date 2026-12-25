@@ -1,6 +1,6 @@
 name	type	units	description	target_muscle	placement_scheme	reference	low_cutoff	high_cutoff	status
-EXG5	EMG	uV	Left masseter, positive pole	masseter	measured	CMS/DRL	DC	208	good
-EXG6	EMG	uV	Left masseter, negative pole	masseter	measured	CMS/DRL	DC	208	good
-EXG7	EMG	uV	Right masseter, positive pole	masseter	measured	CMS/DRL	DC	208	good
-EXG8	EMG	uV	Right masseter, negative pole	masseter	measured	CMS/DRL	DC	208	good
+EXG5	EMG	uV	Left masseter, positive pole	masseter	measured	CMS/DRL	0	208	good
+EXG6	EMG	uV	Left masseter, negative pole	masseter	measured	CMS/DRL	0	208	good
+EXG7	EMG	uV	Right masseter, positive pole	masseter	measured	CMS/DRL	0	208	good
+EXG8	EMG	uV	Right masseter, negative pole	masseter	measured	CMS/DRL	0	208	good
 Status	TRIG	n/a	BioSemi trigger channel (event codes; see events.tsv)	n/a	n/a	n/a	n/a	n/a	good

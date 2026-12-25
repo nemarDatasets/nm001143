@@ -14,7 +14,7 @@ The signal samples are unchanged. In 34 files the conversion replaced patient, r
 
 The upstream channel table and README label EXG5–EXG8 in volts (V). All 36 BDF headers specify microvolts (`uV`) for all four EMG channels. The channel tables here use `uV` to match the physical calibration in the files. No samples were rescaled.
 
-The upstream metadata lists a single 512 Hz low-pass setting. The shared `task-chewing_channels.tsv` uses the 208 Hz value reported in 34 BDF headers. Recording-specific channel tables for sub-M2 and sub-PS1 override that value with the 512 Hz reported in their headers. These values describe the header prefilter fields. No filtering was applied during conversion.
+The upstream metadata lists a single 512 Hz low-pass setting. The shared `task-chewing_channels.tsv` uses the 208 Hz value reported in 34 BDF headers. Recording-specific channel tables for sub-M2 and sub-PS1 override that value with the 512 Hz reported in their headers. The low_cutoff column gives 0 Hz for DC coupling, matching the 0.0 Hz high-pass field in all headers. These values describe the header prefilter fields. No filtering was applied during conversion.
 
 ## Chewing protocol
 

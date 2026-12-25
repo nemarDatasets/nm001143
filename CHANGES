@@ -1,6 +1,6 @@
 1.0.5	2026-12-25
   - Corrected EXG5–EXG8 units to uV in the channel tables to match all 36 BDF headers. No signal samples changed.
-  - Matched low-pass metadata to the BDF headers and documented both settings.
+  - Expressed DC coupling as 0 Hz and matched low-pass metadata to the BDF headers and documented both settings.
   - Identified the adapted Zenodo README text and clarified recording scope and conversion.
 
 1.0.4	2026-12-25
