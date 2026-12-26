@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
-  "description": "Raw surface masseter electromyography (EMG) recorded from 36 participants during rhythmic gum chewing under topical dental anaesthesia and placebo in a counterbalanced crossover design. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and a trigger channel, totalling about 43 hours. The dataset supports investigation of sensorimotor compensation in masticatory rhythm during transient somatosensory deprivation.",
-  "methods_description": "Ag/AgCl cup electrodes recorded left and right masseter poles with the BioSemi ActiveTwo CMS/DRL system at 1024 Hz. Each participant completed two blocks (anaesthesia and placebo, counterbalanced) with four 60-second gum-chewing bouts per block, separated by cognitive tasks (auditory oddball and verbal 2-back).",
+  "description": "Raw surface masseter electromyography (EMG) recorded from 36 participants during rhythmic gum chewing under topical dental anaesthesia and placebo in a counterbalanced crossover design. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and a trigger channel, totalling about 43 hours. The dataset supports study of sensorimotor gain compensation and masticatory rhythm during transient somatosensory deprivation.",
+  "methods_description": "Ag/AgCl cup electrodes recorded left and right masseter poles with the BioSemi CMS/DRL reference system at 1024 Hz. Each participant completed two counterbalanced blocks (anaesthesia and placebo) with four 60-second gum-chewing bouts per block, separated by cognitive tasks (auditory oddball and verbal 2-back). Triggers are stored in the Status channel with accompanying event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +20,9 @@
   },
   "keywords": [
     {
+      "term": "EMG"
+    },
+    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
@@ -35,16 +38,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008406"
     },
     {
-      "term": "Anesthesia, Local",
+      "term": "Anesthesia, Dental",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000772"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000766"
     },
     {
-      "term": "sensorimotor compensation"
+      "term": "somatosensory deprivation"
     },
     {
-      "term": "EMG"
+      "term": "crossover design"
     }
   ],
   "related_identifiers": [
@@ -80,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "eb90d5f8cf11420c21fdd6ebf40058f5324204691bb294028868da77c97f2c19"
+  "source_hash": "64a683f54eea4c9a62e077052efa6d52fff2907c67b318b06291452be5f04066"
 }
