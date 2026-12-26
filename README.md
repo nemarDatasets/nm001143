@@ -25,7 +25,10 @@ The task label `chewing` denotes rhythmic gum chewing. Each participant complete
 Ag/AgCl cup electrodes recorded the left (EXG5 positive, EXG6 negative) and right (EXG7 positive, EXG8 negative) masseter poles with the BioSemi CMS/DRL reference system. The analysis scripts derive bipolar signals by subtracting EXG6 from EXG5 and EXG8 from EXG7.
 
 ## Events
-`sub-*/emg/*_events.tsv` hold the upstream event files: chewing bout onsets and offsets with the condition of each bout, and `rest_marker` rows for trigger codes 3-6. Column and code descriptions are in `task-chewing_events.json`.
+
+Each of the 36 event tables contains 20 rows. Only the eight `chewing_bout` onsets (code 1) carry a `bout_index` and a `condition`. The eight `chewing_bout_end` offsets (code 2) and four `rest_marker` rows (codes 3–6) use `n/a` for both columns.
+
+The onset rows give a nominal duration of 60 seconds. For trigger-based timing, use the corresponding offset row. Across the 288 bouts, the elapsed times calculated from the event tables range from 59.9941 to 60.0147 seconds. See `task-chewing_events.json` for the column definitions.
 
 ## Ethics
 The dataset author's analysis repository (https://github.com/sespinoza-cl/Pap2026-3-emg-ane/blob/ee38e9ae46e8d77755ceba5c117ebb765fc290df/README.md, section "Ethics") states: "Data collected under ethics approval from the Ethics Committee, School of Dentistry, Universidad de Valparaíso (registration code POSTG-06-22), in accordance with the Declaration of Helsinki. All participants provided written informed consent. This secondary analysis falls within the scope of the original approval."

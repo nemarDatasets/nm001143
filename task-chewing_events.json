@@ -5,7 +5,7 @@
     "LongName": "Event onset"
   },
   "duration": {
-    "Description": "Event duration; 60 s for chewing bout onset, 0 for offset/markers",
+    "Description": "Nominal duration of 60 s for a chewing onset and 0 s for offsets and rest markers. The offset trigger records the end of each bout separately.",
     "Units": "s",
     "LongName": "Event duration"
   },
@@ -22,10 +22,10 @@
     "Description": "Raw numeric trigger code from the Status channel"
   },
   "bout_index": {
-    "Description": "Sequential bout number within the recording (1–8). For arm R1: bouts 1-4 = anaesthesia, 5-8 = placebo. For arm R2: bouts 1-4 = placebo, 5-8 = anaesthesia. n/a for non-bout events."
+    "Description": "Sequential bout number (1–8) on chewing onset rows only. In R1, bouts 1–4 are ANE and 5–8 are PLA. R2 reverses this order. Offsets and rest markers use n/a."
   },
   "condition": {
-    "Description": "Experimental condition for this bout. n/a for non-bout events.",
+    "Description": "Experimental condition at chewing onset. Offsets and rest markers use n/a.",
     "Levels": {
       "ANE": "Anaesthesia (lidocaine 10%)",
       "PLA": "Placebo (saline)"

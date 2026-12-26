@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+  - Clarified which event rows carry condition and bout labels and how the nominal duration differs from trigger timing in the README and event sidecar.
+
 1.0.5	2026-12-25
   - Corrected EXG5–EXG8 units to uV in the channel tables to match all 36 BDF headers. No signal samples changed.
   - Expressed DC coupling as 0 Hz and matched low-pass metadata to the BDF headers and documented both settings.
