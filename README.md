@@ -8,7 +8,7 @@ Espinoza, Sebastian. “Sensorimotor gain compensation preserves human masticato
 
 ## Scope and conversion
 
-This release includes all 36 BDF recordings and all 36 event tables from Zenodo, including the two recordings excluded from the main analysis. The original acquisition also included EEG and other external electrodes. The Zenodo export contains only the four masseter poles and the trigger signal. The author's [analysis scripts](https://github.com/sespinoza-cl/Pap2026-3-emg-ane) and derived bipolar signals are outside this release.
+This release includes all 36 BDF recordings and all 36 event tables from Zenodo, including the two recordings excluded from the main analysis. The original acquisition also included EEG and other external electrodes. The Zenodo export contains only the four masseter poles and the trigger signal. The author's [analysis scripts](https://github.com/sespinoza-cl/Pap2026-3-emg-ane) and derived bipolar signals are outside this release. The analysis repository describes processed bipolar signals in NPZ files. The pinned Zenodo record contains BDF recordings with separate electrode poles and no NPZ files.
 
 The signal samples are unchanged. In 34 files the conversion replaced patient, recording and start date/time fields with anonymous placeholders. The other two files already used placeholders. All 36 headers now give 01.01.85 at 00.00.00.
 
@@ -25,6 +25,8 @@ The task label `chewing` denotes rhythmic gum chewing. Each participant complete
 Ag/AgCl cup electrodes recorded the left (EXG5 positive, EXG6 negative) and right (EXG7 positive, EXG8 negative) masseter poles with the BioSemi CMS/DRL reference system. The analysis scripts derive bipolar signals by subtracting EXG6 from EXG5 and EXG8 from EXG7.
 
 ## Events
+
+The BDF Annotations channel stores only the elapsed time at the start of each one-second data record. Across all 36 files, the 155,543 records contain no free-text annotations or event labels. Use the Status channel for triggers and the accompanying event tables for task labels. The event tables preserve the Zenodo values with line endings normalized to LF.
 
 Each of the 36 event tables contains 20 rows. Only the eight `chewing_bout` onsets (code 1) carry a `bout_index` and a `condition`. The eight `chewing_bout_end` offsets (code 2) and four `rest_marker` rows (codes 3–6) use `n/a` for both columns.
 

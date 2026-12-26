@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+  - Explained the timing-only BDF annotations, Status triggers and event tables in the README. Distinguished the Zenodo recordings from the processed signals described in the analysis repository.
+
 1.0.6	2026-12-26
   - Clarified which event rows carry condition and bout labels and how the nominal duration differs from trigger timing in the README and event sidecar.
 
