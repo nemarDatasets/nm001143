@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
-  "description": "Raw surface masseter electromyography (EMG) recorded from 36 participants during rhythmic gum chewing in a counterbalanced crossover of topical dental anaesthesia and placebo. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and a trigger channel, totalling about 43.2 hours. The dataset supports investigation of how sensorimotor gain compensation preserves masticatory rhythm during transient somatosensory deprivation.",
-  "methods_description": "Ag/AgCl cup electrodes recorded the left and right masseter poles with the BioSemi CMS/DRL reference system at 1024 Hz. Each participant completed two blocks (anaesthesia and placebo) in a counterbalanced crossover, with four 60-second gum-chewing bouts per block. Auditory oddball and verbal 2-back cognitive tasks were performed between bouts.",
+  "description": "Raw surface masseter electromyography (EMG) recorded from 36 participants during rhythmic gum chewing under topical dental anaesthesia and placebo in a counterbalanced crossover design. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and a trigger channel, totalling about 43 hours. The dataset supports investigation of sensorimotor compensation in masticatory rhythm during transient somatosensory deprivation.",
+  "methods_description": "Ag/AgCl cup electrodes recorded left and right masseter poles with the BioSemi ActiveTwo CMS/DRL system at 1024 Hz. Each participant completed two blocks (anaesthesia and placebo, counterbalanced) with four 60-second gum-chewing bouts per block, separated by cognitive tasks (auditory oddball and verbal 2-back).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EMG"
-    },
-    {
       "term": "Mastication",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008409"
@@ -38,13 +35,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008406"
     },
     {
-      "term": "dental anaesthesia"
+      "term": "Anesthesia, Local",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000772"
     },
     {
-      "term": "somatosensory deprivation"
+      "term": "sensorimotor compensation"
     },
     {
-      "term": "sensorimotor control"
+      "term": "EMG"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7637e239fd541b2a1aa58c96837a83578d9a88ba996889cb6c60d9dd91662df8"
+  "source_hash": "eb90d5f8cf11420c21fdd6ebf40058f5324204691bb294028868da77c97f2c19"
 }
