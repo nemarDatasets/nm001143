@@ -28,6 +28,8 @@ Ag/AgCl cup electrodes recorded the left (EXG5 positive, EXG6 negative) and righ
 
 The BDF Annotations channel stores only the elapsed time at the start of each one-second data record. Across all 36 files, the 155,543 records contain no free-text annotations or event labels. Use the Status channel for triggers and the accompanying event tables for task labels. The event tables preserve the Zenodo values with line endings normalized to LF.
 
+To recover an event code from the recording, round `onset × 1024` to the nearest sample index, counting from zero. Read the signed 24-bit Status sample at that index, apply the linear calibration from the Status channel’s digital and physical ranges, then round to the nearest integer. This reproduces all 720 table codes. The Status physical maximum differs across files (65790 in 34 recordings and 254 in two), so use each file’s own header. The tables describe selected task markers and omit other Status transitions.
+
 Each of the 36 event tables contains 20 rows. Only the eight `chewing_bout` onsets (code 1) carry a `bout_index` and a `condition`. The eight `chewing_bout_end` offsets (code 2) and four `rest_marker` rows (codes 3–6) use `n/a` for both columns.
 
 The onset rows give a nominal duration of 60 seconds. For trigger-based timing, use the corresponding offset row. Across the 288 bouts, the elapsed times calculated from the event tables range from 59.9941 to 60.0147 seconds. See `task-chewing_events.json` for the column definitions.

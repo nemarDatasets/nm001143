@@ -19,7 +19,7 @@
     "LongName": "Event category"
   },
   "event_code": {
-    "Description": "Raw numeric trigger code from the Status channel"
+    "Description": "Task marker from the Zenodo event table. At the nearest sample to onset, apply the BDF Status channel calibration and round to the nearest integer to recover this code."
   },
   "bout_index": {
     "Description": "Sequential bout number (1–8) on chewing onset rows only. In R1, bouts 1–4 are ANE and 5–8 are PLA. R2 reverses this order. Offsets and rest markers use n/a."

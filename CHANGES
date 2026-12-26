@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+  - Explained how to recover Zenodo event codes from calibrated BDF Status samples in the README and event sidecar. Pinned the author’s ethics reference in dataset_description.json.
+
 1.0.7	2026-12-26
   - Explained the timing-only BDF annotations, Status triggers and event tables in the README. Distinguished the Zenodo recordings from the processed signals described in the analysis repository.
 
