@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001143-blue)](https://doi.org/10.82901/nemar.nm001143)
+
 # Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation
 
 Raw surface masseter EMG from 36 participants during gum chewing under topical dental anaesthesia and placebo. Each participant has one continuous BioSemi ActiveTwo BDF recording at 1024 Hz with four EMG channels and one Status trigger channel. The recordings total 43.2064 hours. The BDF Annotations field carries timing information and is separate from the five signal channels.
