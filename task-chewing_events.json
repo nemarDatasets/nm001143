@@ -22,10 +22,10 @@
     "Description": "Task marker from the Zenodo event table. At the nearest sample to onset, apply the BDF Status channel calibration and round to the nearest integer to recover this code."
   },
   "bout_index": {
-    "Description": "Sequential bout number (1–8) on chewing onset rows only. In R1, bouts 1–4 are ANE and 5–8 are PLA. R2 reverses this order. Offsets and rest markers use n/a."
+    "Description": "Sequential bout number (1–8) shared by the onset and offset. Each offset inherits the number from the immediately preceding onset in the Zenodo table. Rest markers use n/a."
   },
   "condition": {
-    "Description": "Experimental condition at chewing onset. Offsets and rest markers use n/a.",
+    "Description": "Condition for both markers of a chewing bout. Each offset inherits the condition from the immediately preceding onset. In R1, bouts 1–4 are ANE and 5–8 are PLA. R2 reverses this order. Rest markers use n/a.",
     "Levels": {
       "ANE": "Anaesthesia (lidocaine 10%)",
       "PLA": "Placebo (saline)"

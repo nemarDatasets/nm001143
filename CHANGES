@@ -1,3 +1,6 @@
+1.0.9	2026-12-26
+  - Added the paired onset’s bout number and condition to all 288 chewing offsets across 36 event tables. Documented the derivation and unchanged rest markers in the README and event sidecar.
+
 1.0.8	2026-12-26
   - Explained how to recover Zenodo event codes from calibrated BDF Status samples in the README and event sidecar. Pinned the author’s ethics reference in dataset_description.json.
 
