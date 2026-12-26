@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Sensorimotor gain compensa
 - **Total Recording Duration**: 43.2064 hours
 - **Sampling Frequencies (Hz)**: 1024.0
 - **Channel Counts**: {'min': 5, 'max': 5, 'median': 5.0, 'unique': [5]}
-- **Bad Channel Fraction**: 0.0000
+- **Bad Channel Fraction**: 0.0611

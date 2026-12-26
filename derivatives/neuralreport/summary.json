@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-23T19:54:20+00:00",
+  "generated_at": "2026-12-26T01:01:23+00:00",
   "dataset_id": "nm001143",
   "dataset_title": "Sensorimotor gain compensation preserves human masticatory rhythm during transient somatosensory deprivation",
   "modality": "emg",
@@ -23,7 +23,7 @@
       5
     ]
   },
-  "bad_channel_fraction": 0.0,
+  "bad_channel_fraction": 0.061111,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,
@@ -206,7 +206,7 @@
       "study": "BidsEmg",
       "task": "Other",
       "device": "EMG",
-      "report": "bidsemg/bidsemg_light_20261223T195415Z_validation.html",
+      "report": "bidsemg/bidsemg_light_20261226T010113Z_validation.html",
       "snapshot_key": "bidsemg_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "5878df368a6abf88",
+      "cache_root": "3e2f5d8ddddab52e",
       "complete": true
     },
-    "generated_at": "2026-12-23T19:54:15+00:00",
-    "invocation_id": "806570c0bacd4395a82f889c683f94ef",
+    "generated_at": "2026-12-26T01:01:13+00:00",
+    "invocation_id": "e12769dcd99247e59b3191c6d1bd819f",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00024697184562683105,
-        "overview": 0.0007005035877227783,
-        "data_volume": 0.002343118190765381,
-        "study_overview": 0.2577001005411148,
-        "sensor3d": 0.00014542043209075928,
-        "events": 0.005489423871040344,
-        "evoked": 3.5315752029418945e-06,
-        "decoding": 1.7583370208740234e-06,
-        "drop_grid": 3.0249357223510742e-06,
-        "encoding": 2.8461217880249023e-06,
-        "connectivity": 3.084540367126465e-06,
-        "config": 0.00450405478477478,
-        "runtime": 0.00014260411262512207
+        "verdict": 0.00038248300552368164,
+        "overview": 0.0011424273252487183,
+        "data_volume": 0.0027677565813064575,
+        "study_overview": 2.483788847923279,
+        "sensor3d": 0.00026513636112213135,
+        "events": 0.007172510027885437,
+        "evoked": 4.127621650695801e-06,
+        "decoding": 2.9206275939941406e-06,
+        "drop_grid": 3.3676624298095703e-06,
+        "encoding": 3.1441450119018555e-06,
+        "connectivity": 2.9355287551879883e-06,
+        "config": 0.3416662812232971,
+        "runtime": 0.00016956031322479248
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-23T19:54:15+00:00",
+      "recorded_at": "2026-12-26T01:01:13+00:00",
       "context": {
         "study": "BidsEmg",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "ccecfeee5b705b8e069d7a6ae7b9e477d4d43420b67cc967b8536a2e171b0665"
       },
-      "total_s": 0.8623481243848801,
-      "accounted_s": 0.7518333941698074,
-      "overhead_s": 0.11051473021507263,
+      "total_s": 3.5458397567272186,
+      "accounted_s": 3.4231744408607483,
+      "overhead_s": 0.12266531586647034,
       "phases": {
-        "events loading (Study.run)": 0.4131149500608444,
-        "events url map": 0.014949232339859009,
-        "figures build": 0.0009807795286178589,
-        "verdict": 0.0002025216817855835,
-        "report + figures": 0.32258591055870056
+        "events loading (Study.run)": 0.3416407108306885,
+        "events url map": 0.019813314080238342,
+        "figures build": 0.001345321536064148,
+        "verdict": 0.0003171265125274658,
+        "report + figures": 3.06005796790123
       },
       "steps": {}
     },
-    "single_file_report": "bidsemg/bidsemg_light_20261223T195415Z_validation.single.html"
+    "single_file_report": "bidsemg/bidsemg_light_20261226T010113Z_validation.single.html"
   },
   "failures": []
 }

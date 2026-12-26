@@ -20,7 +20,7 @@
     "Description": "Included in main analyses after automated EMG QC",
     "Levels": {
       "yes": "Included (N=34)",
-      "no": "Excluded: dead electrode in one condition"
+      "no": "Excluded for compromised electrodes (sub-M3 and sub-M7)"
     }
   }
 }

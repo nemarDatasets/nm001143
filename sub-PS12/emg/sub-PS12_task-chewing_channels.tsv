@@ -1,0 +1,6 @@
+name	type	units	description	target_muscle	placement_scheme	reference	low_cutoff	high_cutoff	status	status_description
+EXG5	EMG	uV	Left masseter, positive pole	masseter	measured	CMS/DRL	0	208	good	n/a
+EXG6	EMG	uV	Left masseter, negative pole	masseter	measured	CMS/DRL	0	208	good	n/a
+EXG7	EMG	uV	Right masseter, positive pole	masseter	measured	CMS/DRL	0	208	bad	Railed for 8.0% of the recording and for 37–70% of samples in every chewing bout.
+EXG8	EMG	uV	Right masseter, negative pole	masseter	measured	CMS/DRL	0	208	good	n/a
+Status	TRIG	n/a	BioSemi trigger channel (event codes; see events.tsv)	n/a	n/a	n/a	n/a	n/a	good	n/a

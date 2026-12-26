@@ -1,3 +1,8 @@
+1.0.10	2026-12-26
+  - Marked eleven railed EMG channels as bad in recording-specific channels.tsv files for sub-S3, sub-S6, sub-PS7, sub-PS15, sub-M7, sub-PS12 and sub-S12. Described brief railing in sub-M3 and sub-S8. No signal samples changed.
+  - Added a Channel quality section to the README with the criterion and the effect on bipolar derivations. Updated the NeuralReport bad channel fraction.
+  - Reworded the qc_included exclusion label in participants.json because the sub-M7 electrode is railed in both conditions.
+
 1.0.9	2026-12-26
   - Added the paired onset’s bout number and condition to all 288 chewing offsets across 36 event tables. Documented the derivation and unchanged rest markers in the README and event sidecar.
 

@@ -14,7 +14,7 @@ The signal samples are unchanged. In 34 files the conversion replaced patient, r
 
 The upstream channel table and README label EXG5–EXG8 in volts (V). All 36 BDF headers specify microvolts (`uV`) for all four EMG channels. The channel tables here use `uV` to match the physical calibration in the files. No samples were rescaled.
 
-The upstream metadata lists a single 512 Hz low-pass setting. The shared `task-chewing_channels.tsv` uses the 208 Hz value reported in 34 BDF headers. Recording-specific channel tables for sub-M2 and sub-PS1 override that value with the 512 Hz reported in their headers. The low_cutoff column gives 0 Hz for DC coupling, matching the 0.0 Hz high-pass field in all headers. These values describe the header prefilter fields. No filtering was applied during conversion.
+The upstream metadata lists a single 512 Hz low-pass setting. The shared `task-chewing_channels.tsv` uses the 208 Hz value reported in 34 BDF headers. The channel tables for sub-M2 and sub-PS1 override that value with the 512 Hz reported in their headers. The low_cutoff column gives 0 Hz for DC coupling, matching the 0.0 Hz high-pass field in all headers. These values describe the header prefilter fields. No filtering was applied during conversion.
 
 ## Chewing protocol
 
@@ -23,6 +23,23 @@ Adapted from the Zenodo README with units corrected against the BDF headers.
 The task label `chewing` denotes rhythmic gum chewing. Each participant completed two blocks in a counterbalanced crossover, with four 60-second bouts per block and cognitive tasks (auditory oddball and verbal 2-back) between bouts. In arm R1 (18 participants), anaesthesia (ANE) preceded placebo (PLA). Arm R2 (18 participants) followed the reverse order. The `qc_included` column in `participants.tsv` identifies the 34 participants included in the main analysis.
 
 Ag/AgCl cup electrodes recorded the left (EXG5 positive, EXG6 negative) and right (EXG7 positive, EXG8 negative) masseter poles with the BioSemi CMS/DRL reference system. The analysis scripts derive bipolar signals by subtracting EXG6 from EXG5 and EXG8 from EXG7.
+
+## Channel quality
+
+Eleven of the 144 EMG channels are marked `bad` in recording-specific `channels.tsv` files. We measured how often each channel sat at the amplifier rail (absolute value of at least 250,000 µV, with observed plateaus near ±259,000 µV). A channel is `bad` if at least 20% of the samples in any chewing bout are railed. The Zenodo channel table lists every channel as `good`. The table below covers every channel with railed samples during a chewing bout.
+
+| Recording | Channel | Railed samples | Status |
+|---|---|---|---|
+| sub-S3, sub-S6, sub-PS7, sub-PS15 | EXG6 and EXG8 | Over 99.99% of the recording | bad |
+| sub-M7 | EXG8 | Over 99.99% of the recording | bad |
+| sub-PS12 | EXG7 | 8.0% of the recording, 37–70% of every bout | bad |
+| sub-S12 | EXG6 | 25.2% of the recording, up to 98% of placebo bouts, none in anaesthesia bouts | bad |
+| sub-M3 | EXG8 | 3.1% of the recording, at most 7.4% of a bout | good |
+| sub-S8 | EXG8 | 0.1% of the recording, at most 2.4% of a bout | good |
+
+The nine channels railed for over 99.99% of samples contain no usable EMG. Their 70–200 Hz amplitude during chewing is about 0.2 µV RMS, compared with a median of 64 µV across the other channels. In these recordings, subtracting EXG6 from EXG5 or EXG8 from EXG7 does not give a true bipolar signal. The result follows the positive pole alone, measured against CMS/DRL. In sub-S3, sub-S6, sub-PS7 and sub-PS15 this affects both sides, and in sub-M7 the right side only.
+
+The author excluded sub-M3 and sub-M7 from the main analysis. The other seven recordings in the table have `qc_included` set to `yes`, so check channel status as well as `qc_included` when selecting data. The status rule covers railing only and does not assess other artefacts.
 
 ## Events
 
